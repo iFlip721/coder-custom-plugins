@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Entanglement",
+    "description": "Build, run, and inspect Weft AI-orchestration programs: Weft CLI tools for projects, runs, and the node catalog, plus a Weft building skill for agents.",
+    "detail": "docs/DETAIL.md"
+  }
+}

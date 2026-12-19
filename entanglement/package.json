@@ -1,0 +1,30 @@
+{
+  "name": "@local/entanglement",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build, run, and inspect Weft AI-orchestration programs: Weft CLI tools for projects, runs, and the node catalog, plus a Weft building skill for agents.",
+  "type": "module",
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "assets",
+    "icon.svg",
+    "NOTICE.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}
